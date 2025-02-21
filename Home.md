@@ -1,1 +1,1 @@
-Welcome to the condeco-cli wiki!
+[Running on a Raspberry Pi](https://github.com/fiddyschmitt/condeco-cli/wiki/Running-on-a-Raspberry-Pi)
