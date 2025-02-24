@@ -36,6 +36,7 @@ crontab -e
 --Add the following line at the bottom of the file (full paths are required):
 58 23 * * 0 "/home/smith/condeco/autobook.sh"
 
---The "--wait-for-rollover 5" argument instructs the program to query the server continuously for 5 minutes for the new booking window to open, and book immediately thereafter.
+--The "--wait-for-rollover 5" argument instructs the program to query the server continuously for 5 minutes for
+the new booking window to open, and book immediately thereafter.
 
 ```
