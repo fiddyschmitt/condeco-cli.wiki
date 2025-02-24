@@ -17,7 +17,7 @@ chmod +x condeco-cli-linux-arm
 --populate config.ini
 
 --create a script with the following content
-`#!/bin/bash
+#!/bin/bash
 cd "/home/smith/condeco"
 ./condeco-cli-linux-arm" --autobook >> cron.log 2>&1
 
