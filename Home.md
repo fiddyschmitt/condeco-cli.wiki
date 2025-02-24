@@ -1,1 +1,1 @@
-[Running on a Raspberry Pi](https://github.com/fiddyschmitt/condeco-cli/wiki/Running-on-a-Raspberry-Pi)
+[Scheduling in Linux](https://github.com/fiddyschmitt/condeco-cli/wiki/Scheduling-in-Linux)
