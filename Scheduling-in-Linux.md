@@ -14,13 +14,8 @@ wget "https://github.com/fiddyschmitt/condeco-cli/releases/latest/download/conde
 --make it executable
 chmod +x condeco-cli-linux-x64
 
---run this to create config.ini
+--run the program to create a booking
 ./condeco-cli-linux-x64
-
---populate config.ini
-
---confirm it finds the desired desks and attempts to book them, using the following command:
-./condeco-cli-linux-x64 --autobook
 
 --create a script file
 nano autobook.sh
@@ -28,7 +23,7 @@ nano autobook.sh
 --add the following content
 #!/bin/bash
 cd "/home/smith/condeco"
-./condeco-cli-linux-x64 --autobook --wait-for-rollover 5 >> cron.log 2>&1
+./condeco-cli-linux-x64 --autobook --wait-for-rollover 5 >> autobook.log 2>&1
 
 --make it executable
 chmod +x ./autobook.sh
