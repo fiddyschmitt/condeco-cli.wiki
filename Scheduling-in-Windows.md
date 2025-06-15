@@ -1,12 +1,6 @@
 - Download the latest version of [condeco-cli-windows-x64.exe](https://github.com/fiddyschmitt/condeco-cli/releases/latest/download/condeco-cli-win-x64.exe)
 
-- Open a Command Prompt
-
-- Run `condeco-cli-window-x64.exe` which will create `config.ini`
-
-- Open `config.ini` with a text editor and populate it.
-
-- Run it again to confirm it finds the desired desks and attempts to book them, using the following command: `./condeco-cli-window-x64.exe --autobook`
+- Run `condeco-cli-window-x64.exe` and add a booking
 
 - Create a scheduled task:
     - Start -> Task Scheduler
