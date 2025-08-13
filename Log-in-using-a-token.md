@@ -20,6 +20,8 @@ condeco-cli supports logging in with a token. The following steps describe how t
 
 ### Instruct the Android device to install the app
 1. `cd "C:\Program Files (x86)\Android\android-sdk\platform-tools"`
+or
+`cd "C:\users\[username]\AppData\Local\Android\Sdk\platform tools"`
 1. `.\adb.exe install-multiple "C:\Temp\engage\com.condecosoftware.condeco.apk" "C:\Temp\engage\config.arm64_v8a.apk" "C:\Temp\engage\config.en.apk" "C:\Temp\engage\config.mdpi.apk"`
 1. Confirm the app is now installed on the Android device
 
